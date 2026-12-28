@@ -1,29 +1,14 @@
-# 🍓 Raspberry Pi Pico — C Projects
+# Raspberry Pi Pico çalışmaları
 
-> Embedded projects for the Raspberry Pi Pico (RP2040), written in C.
+Raspberry Pi Pico ile C dilinde yaptığım küçük projeler.
 
-![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
-![Raspberry Pi Pico](https://img.shields.io/badge/RP2040-Pico-C51A4A?logo=raspberrypi&logoColor=white)
+1. LED yakma
+2. Buton
+3. PWM ile LED parlaklığı
+4. Potansiyometre (ADC)
+5. Seri porttan veri gönderme
+6. I2C LCD ekran
+7. Dijital voltmetre
+8. Kesme (interrupt) ile refleks oyunu
 
-## About
-
-A set of hands-on embedded-systems projects on the **Raspberry Pi Pico (RP2040)** using the C/C++ SDK — peripherals, sensors and microcontroller fundamentals.
-
-## Topics
-
-- 🔌 GPIO, PWM, ADC
-- 📡 I2C / SPI / UART communication
-- 🌡️ Sensor interfacing
-- ⏱️ Timers & interrupts
-
-## Tech stack
-
-- **C** (Raspberry Pi Pico SDK)
-- **CMake** build system
-
-## Build
-
-Follow the Raspberry Pi Pico C/C++ SDK setup, then build with CMake and flash the generated `.uf2` to the Pico.
-
----
-Made by [İsmet Güler](https://github.com/ismetguler) · [Portfolio](https://ismetguler.github.io)
+Her klasörde kod ve kısa bir açıklama var.
